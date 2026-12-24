@@ -9,6 +9,7 @@
 <meta property="og:description" content="Порядок слов в немецком: правило V2, инверсия, рамка, TeKaMoLo, ADUSO и придаточные — со схемами и примерами.">
 <meta property="og:type" content="article">
 <link rel="icon" href="favicon.png">
+<script defer src="assets/gsap-bundle.min.js"></script>
 </head>
 <body>
 <style>
@@ -522,6 +523,144 @@ footer{padding-block:40px 60px;text-align:center}
   .scene-inner{position:static;min-height:0}
 }
 </style>
+<style data-polish>
+/* === a classroom: paper, wooden chairs, chair number two is painted for the verb === */
+@font-face{font-family:'Playfair Display';font-weight:400 700;font-display:swap;src:url(assets/playfairdisplay-cyrillic.woff2) format('woff2');unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
+@font-face{font-family:'Playfair Display';font-weight:400 700;font-display:swap;src:url(assets/playfairdisplay-latin.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2212}
+@font-face{font-family:'Playfair Display';font-style:italic;font-weight:400 700;font-display:swap;src:url(assets/playfairdisplay-italic-cyrillic.woff2) format('woff2');unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
+@font-face{font-family:'Playfair Display';font-style:italic;font-weight:400 700;font-display:swap;src:url(assets/playfairdisplay-italic-latin.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2212}
+:root{--display:"Playfair Display","Didot","Bodoni 72",Georgia,serif;--de:var(--display);
+  --ground:#F5F3EE;--ink-2:#46504E;--ink-3:#66706D;--line:#D9DAD3;--line-2:#E4E4DD;
+  --pink:#E25F8B;--pink-2:#C93A6B;--pink-ink:#BF3264;--teal:#237D92;--teal-2:#1F7286;--green:#4D8238;--green-2:#4D8238;
+  --card:#FFFEFB;--card-solid:#FFFEFB;--card-2:#EFEEE7;
+  --pap:url(media/tx-paper.webp) 0 0/256px;--vb:linear-gradient(rgba(245,243,238,.55) 0 0);--vc:linear-gradient(rgba(255,254,251,.66) 0 0);--wood:url(media/tx-wood.webp) 0 0/110px;--oak:#D7A05C;--e:cubic-bezier(.22,1,.36,1);
+  --sh-s:0 1px 0 rgba(60,50,30,.14),0 6px 14px rgba(60,50,30,.08);--sh-m:0 1px 0 rgba(60,50,30,.16),0 10px 22px rgba(60,50,30,.1)}
+body{background:var(--vb),var(--pap),var(--ground);font-variant-numeric:lining-nums}
+.silk{display:none}
+.petals span,.petals .p4{background:var(--pap),#F8D6E1;filter:none;opacity:1!important}
+.petals .p1{width:52vw;height:38vw;top:52vh}.petals .p2{width:34vw;height:26vw;background:var(--pap),#CFE6E9}.petals .p3{width:46vw;height:36vw}.petals .p4{width:36vw;height:30vw;background:var(--pap),#D9E8D0}.petals .p5{width:44vw;height:32vw}
+.rail i{background:var(--pink-2)}.rail{height:4px}
+.rise,.rise.in,.reveal-line>span,.reveal-line.on>span{opacity:1;transform:none;transition:none}
+.reveal-line{overflow:visible}
+.card,.module-head,.gcard,.info,.story,.score,.feat{background:var(--vc),var(--pap),var(--card);-webkit-backdrop-filter:none;backdrop-filter:none;box-shadow:var(--sh-m)}
+.wrap{padding-inline:16px}
+section{padding-block:52px 44px}
+.t-soft{font-size:clamp(34px,9.4vw,62px);font-weight:400;line-height:1.08}.t-caps{font-weight:400;font-size:clamp(34px,10vw,76px);letter-spacing:.01em}
+.head{margin-bottom:26px;gap:10px}
+.eyebrow,.module-no,.module-head .sub,.pt-lbl,.statuschip,.datechip,.chip-ghost,.story .age,.result .lbl,.chair .num{font-size:14px;letter-spacing:.01em;text-transform:none;font-weight:650}
+.lead{font-size:17px;line-height:1.55}.small{font-size:16px}.tiny{font-size:14.5px}
+.btn{font-size:17px;letter-spacing:0;text-transform:none;min-height:56px;padding:0 28px;border-radius:14px;background:var(--pap),var(--green);box-shadow:0 4px 0 #34602A;transition:transform .16s var(--e)}
+.btn:hover{filter:none;box-shadow:0 4px 0 #34602A;background:var(--pap),#457633}
+.btn:active,.chip:active{transform:scale(.97)}
+.btn .ic{font-size:17px}
+.datechip{background:var(--teal);padding:7px 12px}.statuschip{color:var(--ink-2);padding:7px 11px}
+.lessons li{font-size:16.5px}.module-head h3{font-size:24px;font-weight:700;line-height:1.2}.module-head{gap:12px;padding:22px 18px}
+.chip-ghost{display:none}.module-actions .btn{width:100%}
+.result{background:var(--pap),var(--pink-2);box-shadow:none;border-radius:12px;position:relative}
+.result p{font-size:16.5px;color:#fff}.result .lbl{opacity:1}
+.ex{gap:5px}.de{font-size:20px;line-height:1.4}.ru{font-size:15.5px}.v,.v-tail,.s{font-weight:700}
+.legend{font-size:15px}
+.gcard .tt{font-size:23px}.gcard .dd{font-size:16px}.gcard:hover{transform:none}
+.info .k{font-size:28px}.info .l{font-size:14.5px}
+.story .title{text-transform:none;font-size:22px}.story .nm{font-size:16px}.pt-list li{font-size:16px}.pt-list .de{font-size:19px!important}
+.pt-b{background:var(--pap),var(--teal)}
+.ava svg{width:30px;height:30px;fill:none;stroke:var(--pink-ink);stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.dots{flex-wrap:nowrap;gap:7px}.dots i{width:36px;height:36px;box-shadow:none;font-style:normal}.dots i:last-child{box-shadow:none}
+.quote{font-size:clamp(20px,5.6vw,40px)}
+a:focus-visible,button:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+
+/* chair: oval back, seat, four legs; the word sits on it */
+.hall{position:relative;width:100%}
+.seats,.hall.h4{display:grid;grid-template-columns:repeat(5,1fr);gap:6px}
+.hall.h4{grid-template-columns:repeat(4,1fr);gap:8px}
+.seat{position:relative;display:block;height:158px;--w:var(--oak);--leg:#4A4038}
+.seat.two{--w:#E25F8B;--leg:#7C2042}
+.seat .bk{position:absolute;left:7%;right:7%;top:0;height:50px;border-radius:46% 46% 26% 26%/62% 62% 26% 26%;background:var(--wood),var(--w);box-shadow:inset 0 2px 0 rgba(255,255,255,.42),inset 0 -4px 0 rgba(0,0,0,.16),0 3px 4px rgba(0,0,0,.2)}
+.seat .bk::after{content:"";position:absolute;left:36%;right:36%;top:13px;height:9px;border-radius:9px;background:rgba(40,25,10,.42)}
+.seat .ss{position:absolute;left:1%;right:1%;top:104px;height:14px;border-radius:5px 5px 9px 9px;background:var(--wood),var(--w);box-shadow:inset 0 2px 0 rgba(255,255,255,.5),inset 0 -4px 0 rgba(0,0,0,.24),0 5px 5px rgba(0,0,0,.18)}
+.seat .lg{position:absolute;inset:34px 12% 0;border-inline:6px solid var(--leg)}
+.seat .lg::after{content:"";position:absolute;left:0;right:0;bottom:15px;height:4px;background:var(--leg)}
+.seat em{position:absolute;left:0;right:0;bottom:-24px;text-align:center;font:700 15px/1 var(--body);color:var(--ink-3)}.seat.two em{color:var(--pink-ink)}
+.wd,.chair{position:absolute;left:3%;right:3%;bottom:54px;z-index:2;display:grid;place-items:center;min-height:50px;padding:5px 2px 7px;border-radius:7px;background:var(--pap),#FFFEFB;color:var(--ink);font:700 19px/1.05 var(--de);text-align:center;box-shadow:0 2px 0 rgba(60,50,30,.25),0 5px 9px rgba(60,50,30,.2);animation:none}
+.wd.v,.chair.is-verb{background:var(--pap),var(--pink-2);color:#fff;box-shadow:0 2px 0 #7C2042,0 5px 9px rgba(124,32,66,.25)}
+.wd.s,.chair.is-subj{background:var(--pap),var(--teal);color:#fff}
+.chairs{position:absolute;inset:0;min-height:0;display:grid;grid-template-columns:repeat(5,1fr);gap:6px;align-items:end;padding-bottom:54px}
+.chair{position:relative;left:auto;right:auto;bottom:auto;margin:0 3%;gap:0;font-size:17px;overflow-wrap:normal}
+.chair .num{display:none}.chair.long{font-size:14.5px;letter-spacing:-.04em;padding-inline:0;margin:0 -4%}
+.scene-inner{padding-block:20px;gap:14px;overflow:clip}
+.scene .hall{margin:26px 0 38px}
+.scene .center.eyebrow{font-size:16px;text-wrap:balance}
+.scene-ru{font-size:17px;color:var(--ink-2)}
+.scene-steps i{height:5px;background:#CFCFC6}.scene-steps i.on{background:var(--pink-2)}
+.chips{display:grid;grid-template-columns:repeat(3,auto);justify-content:stretch}.chip{min-height:50px;font-size:16.5px;border-radius:12px;padding:0 8px;border:1.5px solid #B9BAB0;background:var(--pap),#FFFEFB;color:var(--ink)}.chip:last-child{grid-column:1/-1}
+.chip:hover{transform:none;border-color:var(--ink)}
+.chip[aria-pressed="true"]{background:var(--ink);color:#fff}
+
+/* first screen */
+.first{padding:18px 0 34px!important;overflow-x:clip}
+.first .stack{gap:0}
+.first .eyebrow{margin-bottom:6px}.first h1{font-size:clamp(35px,9.6vw,64px)}.first .t-it{margin-top:8px}.first .lead{margin-top:10px;font-size:16.5px;line-height:1.45}
+.first .btn{width:100%}
+.first .wrap>div:has(.btn){order:3;margin-top:16px}
+.hero-ph{clip-path:inset(-60px 0 -7px);position:relative;order:2;margin:16px -16px 0;height:clamp(250px,calc(100svh - 478px),400px)}
+.hero-ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 30%;-webkit-mask:var(--torn);mask:var(--torn)}
+.hero-ph{--torn:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300' preserveAspectRatio='none'%3E%3Cpath d='M0 9L18 4 41 10 66 5 90 11 121 3 150 9 176 4 205 11 236 5 262 10 291 3 322 9 349 5 374 11 400 6V292L380 297 352 290 325 296 297 291 268 298 240 292 214 297 183 290 152 297 124 291 96 298 70 292 44 297 20 291 0 296Z'/%3E%3C/svg%3E") 0 0/100% 100% no-repeat}
+.hero-ph .hall{position:absolute;left:12px;right:12px;bottom:-4px;width:auto}
+.hero-ph .seat{height:176px}
+.hero-ph .wd{bottom:72px;font-size:20px}
+
+/* schemes rebuilt from the drawings, sized for a thumb */
+.figure{margin:0}
+.figure figcaption{font-size:15.5px;color:var(--ink-2)}
+.has-dg .diagram{display:none}
+.dgm{display:grid;gap:8px;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.dgl{font:650 15px/1.3 var(--body);color:var(--ink-2);margin-top:10px}.dgl:first-child{margin-top:0}
+.dgl.pink{color:var(--pink-ink)}.dgl.teal{color:var(--teal-2)}
+.dgr{display:flex;flex-wrap:wrap;gap:6px;align-items:stretch}.dgi{display:flex;gap:6px;flex:1 1 auto}
+.dgc{flex:1 1 auto;display:grid;place-content:center;justify-items:center;min-height:50px;padding:6px 6px 8px;border-radius:8px;background:var(--pap),#EFEEE7;color:var(--ink);font:600 17.5px/1.1 var(--de);text-align:center;white-space:nowrap;box-shadow:0 2px 0 rgba(60,50,30,.22);position:relative}
+.dgc small{font:650 13px/1.1 var(--body);opacity:.85;margin-bottom:3px}
+.dgc.v{background:var(--pap),var(--pink-2);color:#fff;box-shadow:0 2px 0 #7C2042}.dgc.s{background:var(--pap),var(--teal);color:#fff;box-shadow:0 2px 0 #124653}
+.dgc.k{background:var(--pap),#D9E8D0}.dgc.g{background:none;box-shadow:inset 0 0 0 1.5px #A9AAA0}
+.dgx{flex:0 0 auto;align-self:center;font:500 17px/1.2 var(--de);color:var(--ink);padding:0 2px}
+.dgx.ok{font:700 15px/1 var(--body);color:var(--green)}
+.dgx.nl{flex-basis:100%}
+.brk{height:22px;margin-top:6px;border:3px solid var(--pink-2);border-bottom:0;border-radius:14px 14px 0 0}
+.bars7{display:grid;gap:9px}
+.bars7 div{display:grid;grid-template-columns:1fr;position:relative;height:44px;border-radius:0 8px 8px 0;background:var(--pap),var(--b);color:#fff;align-items:center;font:650 16px/1 var(--body);padding:0 12px;transform-origin:0 50%}
+.bars7 b{position:absolute;right:12px;font:italic 600 20px/1 var(--display)}
+.tk4{display:grid;grid-template-columns:repeat(4,1fr);gap:6px}
+.tk4 div{display:grid;justify-items:center;gap:7px;font:650 14px/1.1 var(--body);color:var(--ink-2);text-align:center}
+.tk4 .dgc{width:100%;min-height:62px;font-size:27px;font-style:italic}.tk4 i{font:500 17px/1.1 var(--de);color:var(--ink)}
+.tkl{height:4px;border-radius:4px;background:var(--teal);margin-top:6px;transform-origin:0 50%}
+
+@media (min-width:720px){
+  section{padding-block:92px 72px}
+  .first .btn{width:auto}
+  .btn{padding:0 34px}.module-actions .btn{width:auto}
+  .chips{display:flex}.chip{padding:0 22px}
+  .dgc{font-size:22px;min-height:62px}.dgl{font-size:16px}.dgx{font-size:19px}.dgx.nl{flex-basis:auto}
+}
+@media (min-width:1000px){
+  .wrap{max-width:70rem}
+  .first{padding:52px 0 60px!important}
+  .first .wrap{display:grid;grid-template-columns:1fr 1.05fr;column-gap:56px;text-align:left;align-items:start;grid-template-rows:auto auto auto auto 1fr}
+  .first .wrap>*{grid-column:1}.first .wrap>div:has(.btn){align-items:flex-start!important;margin-top:26px}.first .lead{margin-inline:0!important;font-size:19px;margin-top:18px}.first h1{font-size:62px}.first .t-it{font-size:30px!important;margin-top:14px}
+  .first .hero-ph{grid-column:2;grid-row:1/6;height:560px;margin:0}
+  .petals span{max-width:400px;max-height:300px}
+  .chips{justify-content:center}.chair.long{font-size:20px;letter-spacing:0;margin:0 1%}
+  .hero-ph .hall{left:34px;right:34px}.hero-ph .seat{height:230px}.hero-ph .bk{height:70px}.hero-ph .ss{top:146px}.hero-ph .wd{bottom:86px;min-height:62px;font-size:27px}
+  .info{padding:22px}
+  section>.wrap.stack:has(>.card>.stack .figure){max-width:52rem}
+  section:has(.bars7) .wrap{max-width:52rem}
+  #program>.wrap.stack:has(>.module-head+.card){display:grid;grid-template-columns:5fr 6fr;gap:22px;align-items:stretch;margin-bottom:26px!important}
+  #program .module-head,#program .wrap>.card{padding:32px 30px}
+  #program .wrap>.card{align-content:center;display:grid}
+  #m1 .wrap,#program>.wrap.stack:not(:has(>.card)){max-width:52rem}
+  .scene .hall{max-width:46rem;margin-inline:auto}.scene .seat{height:200px}.scene .bk{height:64px}.scene .ss{top:132px}.chairs{padding-bottom:68px}.chair{font-size:23px;min-height:60px}
+  .score{max-width:56rem;margin-inline:auto}
+}
+@media (max-width:360px){.wd,.chair{font-size:15px}.hero-ph .wd{font-size:17px}.dgc{font-size:16px;padding-inline:6px}}
+</style>
 
 <div class="rail" aria-hidden="true"><i id="railFill"></i></div>
 <div class="silk" aria-hidden="true"></div>
@@ -532,7 +671,7 @@ footer{padding-block:40px 60px;text-align:center}
 <div class="page">
 
   <!-- ═════════ ПЕРВЫЙ ЭКРАН ═════════ -->
-  <section style="padding-block:56px 30px">
+  <section class="first">
     <div class="wrap center stack s-20">
       <span class="eyebrow rise" data-d="0">Немецкий · A1 → B1</span>
       <h1 class="t-soft" data-reveal>Научись слышать,<br>где стоит глагол…</h1>
@@ -544,6 +683,7 @@ footer{padding-block:40px 60px;text-align:center}
       <div class="rise" data-d="540" style="display:flex;flex-direction:column;gap:10px;align-items:center">
         <a class="btn magnet" href="#program">Начать разбор <span class="ic">↓</span></a>
       </div>
+      <div class="hero-ph" aria-hidden="true"><img src="media/klasse.webp" width="860" height="721" alt="" fetchpriority="high"><div class="hall h4" id="hall4"><span class="seat"><i class="lg"></i><i class="bk"></i><i class="ss"></i><b class="wd">Heute</b></span><span class="seat two"><i class="lg"></i><i class="bk"></i><i class="ss"></i><b class="wd v">gehe</b></span><span class="seat"><i class="lg"></i><i class="bk"></i><i class="ss"></i><b class="wd s">ich</b></span><span class="seat"><i class="lg"></i><i class="bk"></i><i class="ss"></i><b class="wd">ins Kino</b></span></div></div>
     </div>
   </section>
 
@@ -705,7 +845,7 @@ footer{padding-block:40px 60px;text-align:center}
           <div class="wrap stack s-14">
             <p class="center eyebrow">Меняем первое место — смотрим на стул №2</p>
             <div class="scene-steps" id="sceneSteps" aria-hidden="true"><i class="on"></i><i></i><i></i><i></i></div>
-            <div class="chairs" id="chairs"></div>
+            <div class="hall"><div class="seats" aria-hidden="true"><span class="seat"><i class="lg"></i><i class="bk"></i><i class="ss"></i><em>1</em></span><span class="seat two"><i class="lg"></i><i class="bk"></i><i class="ss"></i><em>2</em></span><span class="seat"><i class="lg"></i><i class="bk"></i><i class="ss"></i><em>3</em></span><span class="seat"><i class="lg"></i><i class="bk"></i><i class="ss"></i><em>4</em></span><span class="seat"><i class="lg"></i><i class="bk"></i><i class="ss"></i><em>5</em></span></div><div class="chairs" id="chairs"></div></div>
             <p class="scene-ru" id="sceneRu"></p>
             <div class="chips" id="chips">
               <button class="chip" type="button" data-i="0" aria-pressed="true">Ich</button>
@@ -751,7 +891,7 @@ footer{padding-block:40px 60px;text-align:center}
                 <text class="dg-l pink dg-item" x="180" y="150" style="transition-delay:320ms">ИНВЕРСИЯ · ПОДЛЕЖАЩЕЕ УШЛО ЗА ГЛАГОЛ</text>
               </svg>
             </figure>
-            <p class="small"><b>Место — это блок, а не слово.</b> «Mit meiner Schwester» — четыре слова и одно место. Считай блоками, и половина ошибок исчезнет.</p>
+            <p class="small"><b>Место — это блок, а не слово.</b> «Mit meiner Schwester» — три слова и одно место. Считай блоками, и половина ошибок исчезнет.</p>
           </div>
         </div>
       </div>
@@ -1120,7 +1260,7 @@ footer{padding-block:40px 60px;text-align:center}
       <div class="stories rise">
         <div class="story">
           <div class="who">
-            <span class="ava">🗣️</span>
+            <span class="ava"><svg viewBox="0 0 24 24"><path d="M4 5h16v11H11l-5 4v-4H4z"/><path d="M8 9h8M8 12h5"/></svg></span>
             <span class="nm">Рассказ о планах</span>
             <span class="age">A1</span>
           </div>
@@ -1145,7 +1285,7 @@ footer{padding-block:40px 60px;text-align:center}
 
         <div class="story">
           <div class="who">
-            <span class="ava">🧩</span>
+            <span class="ava"><svg viewBox="0 0 24 24"><path d="M9 14a4 4 0 0 1 0-6l2-2a4 4 0 0 1 6 6l-1 1"/><path d="M15 10a4 4 0 0 1 0 6l-2 2a4 4 0 0 1-6-6l1-1"/></svg></span>
             <span class="nm">Объяснение причины</span>
             <span class="age">A2 – B1</span>
           </div>
@@ -1170,7 +1310,7 @@ footer{padding-block:40px 60px;text-align:center}
 
         <div class="story">
           <div class="who">
-            <span class="ava">🎧</span>
+            <span class="ava"><svg viewBox="0 0 24 24"><path d="M4 15v-3a8 8 0 0 1 16 0v3"/><path d="M4 15h3v5H5a1 1 0 0 1-1-1zM20 15h-3v5h2a1 1 0 0 0 1-1z"/></svg></span>
             <span class="nm">Понимание на слух</span>
             <span class="age">B1</span>
           </div>
@@ -1349,6 +1489,7 @@ footer{padding-block:40px 60px;text-align:center}
     st.w.forEach(function(pair, k){
       var el = document.createElement("div");
       el.className = "chair" + (pair[1]==="v" ? " is-verb" : pair[1]==="s" ? " is-subj" : "");
+      if(pair[0].length > 12) el.className += " long";
       el.style.animationDelay = reduce ? "0ms" : (k*60) + "ms";
       var num = document.createElement("span");
       num.className = "num"; num.textContent = k+1;
@@ -1440,5 +1581,122 @@ footer{padding-block:40px 60px;text-align:center}
 })();
 </script>
 
+<script data-polish>
+(function(){
+  function $(s,r){ return (r||document).querySelector(s); }
+  function $$(s,r){ return Array.prototype.slice.call((r||document).querySelectorAll(s)); }
+  function el(t, c, h){ var e = document.createElement(t); if(c) e.className = c; if(h !== undefined) e.textContent = h; return e; }
+  function kind(n){ return ['v','s','k','g'].filter(function(k){ return n.classList.contains(k); })[0] || ''; }
+  function num(n, a){ return +n.getAttribute(a); }
+
+  /* the small drawings become rows of real chips: every box and label is read from the svg itself */
+  function rebuild(svg){
+    var boxes = $$('rect', svg).map(function(r){ return {x:num(r,'x'), y:num(r,'y'), w:num(r,'width'), h:num(r,'height'), c:kind(r), f:r.getAttribute('fill') || '', t:[]}; });
+    var texts = $$('text', svg).map(function(t){ return {x:num(t,'x'), y:num(t,'y'), n:t.classList.contains('dg-n'), l:t.classList.contains('dg-l'), c:t.classList.contains('pink') ? 'pink' : t.classList.contains('teal') ? 'teal' : '', s:t.textContent.trim()}; });
+    var box = el('div', 'dgm');
+    if(boxes[0].w === 38 && boxes[0].f){
+      box.className = 'bars7'; var P = ['var(--green)','var(--teal)','var(--green)','var(--pink-2)','var(--teal)','var(--green)','var(--pink-2)'];
+      boxes.forEach(function(b, i){ var m = b.x + 19, my = texts.filter(function(t){ return Math.abs(t.x - m) < 4; }), d = el('div', '', cap((my.filter(function(t){ return t.l; })[0] || {s:''}).s)); d.style.setProperty('--b', P[i]); d.style.width = Math.round(b.h/76*48 + 52) + '%'; d.appendChild(el('b', '', (my.filter(function(t){ return t.n; })[0] || {}).s)); box.appendChild(d); });
+      return box;
+    }
+    if(boxes[0].f){
+      var g = el('div', 'tk4'), K = ['s','k','','v'];
+      boxes.forEach(function(b, i){ var my = texts.filter(function(t){ return t.x > b.x && t.x < b.x + b.w; }).sort(function(p, q){ return p.y - q.y; }), d = el('div'); d.appendChild(el('span', '', cap(my[0].s))); d.appendChild(el('span', 'dgc ' + K[i], my[1].s)); d.appendChild(el('i', '', my[2].s)); d.appendChild(el('span', '', cap(my[3].s))); g.appendChild(d); });
+      box.appendChild(g); box.appendChild(el('div', 'tkl')); return box;
+    }
+    var rows = [], items = [];
+    boxes.forEach(function(b){ var r = rows.filter(function(r){ return Math.abs(r.y - b.y) < 5; })[0]; if(!r){ r = {y:b.y, h:b.h, b:[], x:[]}; rows.push(r); items.push(r); } r.b.push(b); });
+    texts.forEach(function(t){
+      var b = boxes.filter(function(b){ return t.x >= b.x && t.x <= b.x + b.w && t.y >= b.y && t.y <= b.y + b.h; })[0];
+      if(b){ b.t.push(t); return; }
+      var r = rows.filter(function(r){ return t.y > r.y && t.y < r.y + r.h && t.x > r.b[r.b.length-1].x; })[0];
+      if(r) r.x.push(t); else items.push(t);
+    });
+    items.sort(function(a, b){ return a.y - b.y || a.x - b.x; });
+    items.forEach(function(it){
+      if(!it.b){ box.appendChild(it.l ? el('div', 'dgl ' + it.c, cap(it.s)) : el('div', 'dgx', it.s)); return; }
+      var row = el('div', 'dgr'), inn = el('div', 'dgi'); row.appendChild(inn); it.b.sort(function(a, b){ return a.x - b.x; }).forEach(function(b){ var c = el('span', 'dgc ' + b.c); b.t.sort(function(p, q){ return p.y - q.y; }).forEach(function(t){ c.appendChild(t.n ? el('small', '', cap(t.s)) : document.createTextNode(t.s)); }); inn.appendChild(c); });
+      it.x.forEach(function(t){ row.appendChild(el('span', 'dgx ' + (t.l ? 'ok' : 'nl'), t.l ? cap(t.s) : t.s)); });
+      box.appendChild(row);
+    });
+    return box;
+  }
+  /* labels were typed in capitals; terms with their own capitals keep them */
+  function cap(s){ return s.split(' ').map(function(w, i){ if(/^(TEKAMOLO|ADUSO|W-)/.test(w)) return w.indexOf('TEKAMOLO') === 0 ? 'TeKaMoLo' : w.indexOf('W-') === 0 ? 'W-' + w.slice(2).toLowerCase() : w; if(/^(DESHALB|WEIL|ANRUFEN|AN|RUFEN)$/.test(w)) return w.toLowerCase(); w = w.toLowerCase(); return i ? w : w.charAt(0).toUpperCase() + w.slice(1); }).join(' '); }
+
+  var svgs = $$('.diagram'), dg = svgs.map(function(s){ try{ var b = rebuild(s); b.setAttribute('role', 'img'); b.setAttribute('aria-label', s.getAttribute('aria-label') || ''); s.parentNode.insertBefore(b, s); s.parentNode.classList.add('has-dg'); return b; }catch(e){ return null; } });
+  function chip(d, r, i){ var row = $$('.dgi', d)[r]; return row && row.children[i]; }
+
+  /* the frame: a bracket from the verb to its tail */
+  var fr = dg[3], brk;
+  function frame(){ if(!fr) return; var a = chip(fr, 0, 1), b = chip(fr, 0, 3), o = fr.getBoundingClientRect(); if(!a || !b) return; if(!brk){ brk = el('div', 'brk'); fr.insertBefore(brk, $('.dgr', fr)); } var x = a.getBoundingClientRect(), y = b.getBoundingClientRect(); brk.style.marginLeft = (x.left - o.left + x.width/2 - 2) + 'px'; brk.style.width = (y.left + y.width/2 - x.left - x.width/2 + 4) + 'px'; }
+  frame(); window.addEventListener('resize', frame); if(document.fonts && document.fonts.ready) document.fonts.ready.then(frame);
+
+  function run(){
+    var g = window.gsap, still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if(!g || !window.ScrollTrigger || still) return;
+    g.registerPlugin(ScrollTrigger); ScrollTrigger.config({ignoreMobileResize:true});
+    function hop(t, e, dx, dy, at, d){ t.fromTo(e, {x:dx}, {x:0, duration:d, ease:'power2.inOut'}, at).fromTo(e, {y:dy}, {keyframes:[{y:Math.min(dy, 0) - 44, duration:d*.5, ease:'power2.out'}, {y:0, duration:d*.5, ease:'power2.in'}]}, at); }
+    function from(a, b){ var p = a.getBoundingClientRect(), q = b.getBoundingClientRect(); return [p.left + p.width/2 - q.left - q.width/2, p.top - q.top]; }
+
+    /* first screen: wrong seating, then everybody takes the right chair */
+    var H = $('#hall4');
+    if(H){
+      var w = $$('.wd', H), st = $$('.seat', H), sit = function(first){
+        g.killTweensOf(w); g.set(w, {x:0, y:0, scale:1});
+        var t = g.timeline(), step = st[1].getBoundingClientRect().left - st[0].getBoundingClientRect().left;
+        g.set(w[1], {x:step}); g.set(w[2], {x:-step});
+        if(first){ t.from(st, {y:190, duration:.65, ease:'back.out(1.25)', stagger:.07}, 0).from(w, {scale:.4, duration:.45, ease:'back.out(2)', stagger:.07}, .3); }
+        var at = first ? 1.35 : .35;
+        t.to(w[1], {keyframes:{rotation:[0, -5, 5, 0]}, duration:.35}, at - .3);
+        hop(t, w[1], step, 0, at, .7); hop(t, w[2], -step, 0, at + .1, .7);
+        t.fromTo(st[1], {y:0}, {keyframes:{y:[0, 6, 0]}, duration:.28}, at + .68);
+      };
+      sit(true); H.style.cursor = 'pointer'; H.addEventListener('click', function(){ sit(false); });
+      g.fromTo('.hero-ph img', {scale:1.12, yPercent:-3}, {scale:1.02, yPercent:4, ease:'none', scrollTrigger:{trigger:'.hero-ph', start:'top 60%', end:'bottom top', scrub:true}});
+    }
+
+    /* the big hall: words change seats, the verb never leaves chair two */
+    var hall = $('#chairs'), last = {};
+    function snap(){ last = {}; $$('.chair', hall).forEach(function(c){ last[c.lastElementChild.textContent.toLowerCase()] = c.getBoundingClientRect(); }); }
+    if(hall){
+      snap();
+      new MutationObserver(function(){
+        var t = g.timeline(), old = last, base = hall.getBoundingClientRect();
+        $$('.chair', hall).forEach(function(c, i){
+          var k = c.lastElementChild.textContent.toLowerCase(), p = old[k], q = c.getBoundingClientRect();
+          if(c.classList.contains('is-verb')){ t.fromTo(c, {scale:1}, {keyframes:{scale:[1, 1.12, 1]}, duration:.5, ease:'power1.inOut'}, .5); return; }
+          if(p) hop(t, c, p.left - q.left, 0, i*.05, .65); else t.fromTo(c, {y:-150, opacity:0}, {y:0, opacity:1, duration:.55, ease:'power2.in'}, i*.05);
+        });
+        snap();
+      }).observe(hall, {childList:true});
+      window.addEventListener('resize', snap);
+      g.from('.scene .seat', {y:70, rotation:-3, duration:.6, ease:'back.out(1.5)', stagger:.07, scrollTrigger:{trigger:'.scene .hall', start:'top 85%', once:true}});
+    }
+
+    /* each scheme plays its own move: who leaves which place and where it lands */
+    var MV = {2:[[0,0,1,2]], 3:[[0,1,0,3]], 4:[[0,1,1,0]], 5:[[2,2,2,1],[2,1,2,2]], 7:[[1,3,1,2],[1,2,1,3]], 8:[[0,1,1,3]]};
+    dg.forEach(function(d, n){
+      if(!d) return;
+      function play(){
+        var t = g.timeline(), c = $$('.dgc,.dgx', d); g.killTweensOf(c); g.set(c, {clearProps:'transform,opacity'});
+        if(d.classList.contains('bars7')){ t.from(d.children, {scaleX:0, duration:.8, ease:'power3.out', stagger:.08}); return; }
+        if(n === 6){ t.from($$('.dgc', d), {y:-90, rotation:function(i){ return i%2 ? 9 : -9; }, opacity:0, duration:.5, ease:'bounce.out', stagger:.28}).from($('.tkl', d), {scaleX:0, duration:1.1, ease:'power2.inOut'}, .1); return; }
+        var M = MV[n] || [], go = M.map(function(m){ return chip(d, m[2], m[3]); });
+        t.from(c.filter(function(e){ return go.indexOf(e) < 0; }), {opacity:0, y:12, duration:.4, ease:'power2.out', stagger:.05}, 0);
+        if(n === 3){ g.set(brk, {clipPath:'inset(0 100% 0 0)'}); t.to(brk, {clipPath:'inset(0 0% 0 0)', duration:.7, ease:'power2.inOut'}, .75); }
+        M.forEach(function(m, i){ var a = chip(d, m[0], m[1]), b = go[i], v = from(a, b); hop(t, b, v[0], v[1], .75 + i*.08, .9); t.to(b, {keyframes:{scale:[1, 1.13, 1]}, duration:.32}, 1.7 + i*.08); });
+      }
+      ScrollTrigger.create({trigger:d, start:'top 74%', once:true, onEnter:play});
+      d.addEventListener('click', play);
+    });
+
+    $$('[data-reveal]').forEach(function(h){ if(h.getBoundingClientRect().top < innerHeight) return; g.from($$('.reveal-line > span', h), {yPercent:70, opacity:0, rotation:2, transformOrigin:'0 100%', duration:.7, ease:'power3.out', stagger:.1, scrollTrigger:{trigger:h, start:'top 90%', once:true}}); });
+    ScrollTrigger.batch('.gcard,.info,.story,.module-head', {start:'top 94%', once:true, onEnter:function(b){ g.from(b, {y:26, duration:.55, ease:'power3.out', stagger:.06, clearProps:'transform'}); }});
+    window.addEventListener('load', function(){ ScrollTrigger.refresh(); });
+  }
+  if(document.readyState === 'loading') document.addEventListener('DOMContentLoaded', run); else run();
+})();
+</script>
 </body>
 </html>
